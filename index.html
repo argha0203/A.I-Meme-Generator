@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Meme Generator</h1>
+            <p>Enter a prompt and get a hilarious meme!</p>
+        </header>
+        
+        <section class="features-section">
+            <h2>Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-magic"></i>
+                    <h3>AI-Powered</h3>
+                    <p>Generate memes instantly using advanced AI technology</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-image"></i>
+                    <h3>Custom Templates</h3>
+                    <p>Choose from a variety of popular meme templates</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-text-height"></i>
+                    <h3>Text Customization</h3>
+                    <p>Customize text size, color, and position</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-share-alt"></i>
+                    <h3>Easy Sharing</h3>
+                    <p>Download and share your memes instantly</p>
+                </div>
+            </div>
+        </section>
+        
+        <main>
+            <div class="input-section">
+                <form id="meme-form">
+                    <div class="form-group">
+                        <label for="prompt">Your Prompt:</label>
+                        <input type="text" id="prompt" placeholder="Enter something funny..." required>
+                    </div>
+                    <button type="submit" id="generate-btn">Generate Meme</button>
+                </form>
+            </div>
+            
+            <div class="output-section">
+                <div id="loading" class="hidden">Generating your memes... (This may take up to a minute)</div>
+                <div id="meme-container" class="hidden grid-container">
+                    <!-- Images will be dynamically added here -->
+                </div>
+                <div id="error-message" class="hidden"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Created with ❤️ | Using meme APIs</p>
+        </footer>
+    </div>
+    
+    <script src="script.js" type="module"></script>
+</body>
+</html>
